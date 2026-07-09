@@ -1,0 +1,15 @@
+# Compiled class files
+*.class
+bin/
+
+# IDE files
+.idea/
+.vscode/
+
+# Local/Agent directories
+.gemini/
+.agents/
+walkthrough.md
+task.md
+implementation_plan.md
+test_input.txt
